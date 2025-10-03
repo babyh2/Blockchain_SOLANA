@@ -1,0 +1,20 @@
+# Ignore node_modules (thư viện cài bằng npm)
+node_modules/
+
+# Ignore file cấu hình môi trường (chứa secret key)
+.env
+
+# Ignore file secret (nếu có lưu ra để copy vào .env)
+secret.json
+
+# Ignore log files
+*.log
+
+# Ignore build output (nếu sau này bạn dùng tsc build ra js)
+dist/
+build/
+out/
+
+# Ignore hệ thống editor / OS
+.DS_Store
+Thumbs.db
